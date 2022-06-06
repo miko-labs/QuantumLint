@@ -1,0 +1,24 @@
+# Python & virtual environments
+.venv/
+env/
+*.env
+
+# Build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+
+# Local project clutter
+.DS_Store
+AGENTS.md
+*.sqlite3
+
+# Dependency folders
+node_modules/
+pip-wheel-metadata/
+
+# Logs and caches
+*.log
+*.cache
+
