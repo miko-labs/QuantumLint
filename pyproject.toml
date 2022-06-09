@@ -1,0 +1,14 @@
+[project]
+name = "quantumlint"
+version = "0.1.0"
+description = "Solo CLI to generate mixed-domain dev prompts for journaling my learning sprint."
+readme = "README.md"
+authors = ["miko-labs <usagkzsta86346@outlook.com>"]
+requires-python = ">=3.9"
+dependencies = [
+    "click>=8.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
