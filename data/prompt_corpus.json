@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Audit the retry logic on the billing API",
+    "focus": "web2",
+    "tags": ["tooling", "ops", "node"]
+  },
+  {
+    "title": "Wire up a wallet health-check alongside the exchange ticker",
+    "focus": "web3",
+    "tags": ["bot", "monitoring", "rust"]
+  },
+  {
+    "title": "Reface the README with a quick visual map",
+    "focus": "web2",
+    "tags": ["docs", "design", "guides"]
+  },
+  {
+    "title": "Synthesize a proxy layer that can replay contract events",
+    "focus": "web3",
+    "tags": ["trading", "aws", "eventing"]
+  },
+  {
+    "title": "Sketch a CLI sketch to capture AI prompt ideas",
+    "focus": "ai",
+    "tags": ["python", "cli", "studio"]
+  },
+  {
+    "title": "Draft a notebook that lists the most boring hacks in physics",
+    "focus": "science",
+    "tags": ["notebook", "md", "retrospective"]
+  },
+  {
+    "title": "Cast a small script to methodically rotate through testing scenarios",
+    "focus": "tooling",
+    "tags": ["scripts", "testing", "bash"]
+  },
+  {
+    "title": "Pair a trading signal jotter with a streaming data stub",
+    "focus": "trading",
+    "tags": ["data", "go", "pipeline"]
+  }
+]
